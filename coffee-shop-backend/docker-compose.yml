@@ -1,0 +1,8 @@
+services:
+  coffee-shop-api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - OWNER_USERNAME=owner
+      - OWNER_PASSWORD=owner-secret-123
